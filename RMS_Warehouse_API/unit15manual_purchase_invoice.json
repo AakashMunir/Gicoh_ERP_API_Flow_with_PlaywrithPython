@@ -1,0 +1,40 @@
+{
+  "shop": "CUST-SIR-0027",
+  "supplier": "SUP-IU-00013",
+  "posting_date": "2026-12-17",
+  "posting_time": "18:33:06",
+  "remarks": "RMS purchase invoice with stock update-2026-12-17",
+  "due_date": "2026-12-21",
+  "buying_price_list": "Default Buying",
+  "company": "Unit 6 Retail",
+  "dnNo": "MAT-DN-2026-34403,MAT-DN-2026-34404",
+  "rms_sales_invoice_number": null,
+  "chart_of_account": null,
+  "rms_reference_id": "RMS-119000001",
+  "request_from": "RMS",
+  "taxes": {
+    "Withholding": 0
+  },
+  "items": [
+    {
+      "item_code": "FL010",
+      "qty": 10,
+      "rate": 118,
+      "batch_no": "5620-639331110524369919",
+      "manufacturing_date": "2026-12-17",
+      "expiry_date": "2027-01-09",
+      "rms_delivery_no": "MAT-DN-2026-34403",
+      "rms_tax": 18
+    },
+    {
+      "item_code": "FL010",
+      "qty": 10,
+      "rate": 118,
+      "batch_no": "5621-639331110705313233",
+      "manufacturing_date": "2026-12-17",
+      "expiry_date": "2027-01-09",
+      "rms_delivery_no": "MAT-DN-2026-34404",
+      "rms_tax": 18
+    }
+  ]
+}

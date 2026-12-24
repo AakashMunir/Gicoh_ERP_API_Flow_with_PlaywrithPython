@@ -1,0 +1,2433 @@
+{
+  "shop": "CUST-SIR-0027",
+  "rms_sales_invoice_number": "RMS-SI-20261222163752",
+  "posting_date": "2026-12-15",
+  "posting_time": "08:15:00",
+  "remarks": "RMS sale sync 2026-12-15",
+  "due_date": "2026-12-20",
+  "company": "Unit 6 Retail",
+  "taxes": {
+    "POS Fee": 50,
+    "Sales Promotions": -20,
+    "Loyalty Expense": -30,
+    "Home Delivery Income": 10,
+    "Home Delivery Expenses": -10,
+    "Entertainment Expenses": 0,
+    "Sales Tax": 0,
+    "Other Income": 0
+  },
+  "rms_discount_item": [
+    {
+      "item_code": "NG356",
+      "item_name": "Non Woven Bag general 15 x 18 Fabric",
+      "discount": 28
+    },
+    {
+      "item_code": "NG357",
+      "item_name": "Non Woven Bag general 18 x 22 Fabric",
+      "discount": 5334
+    }
+  ],
+  "items": [
+    {
+      "item_code": "FB002-F01-L",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845272370"
+    },
+    {
+      "item_code": "FB002-F01-S",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845273370"
+    },
+    {
+      "item_code": "FB002-F01-XL",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845274370"
+    },
+    {
+      "item_code": "FB002-F01-XS",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845275370"
+    },
+    {
+      "item_code": "FB002-F02-S",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845276370"
+    },
+    {
+      "item_code": "FB002-F04-S",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845385370"
+    },
+    {
+      "item_code": "FB002-F06-S",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845383370"
+    },
+    {
+      "item_code": "FB003-F01-L",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845277370"
+    },
+    {
+      "item_code": "FB003-F01-S",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845278370"
+    },
+    {
+      "item_code": "FB003-F02-S",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845279370"
+    },
+    {
+      "item_code": "FB003-F03-S",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845280370"
+    },
+    {
+      "item_code": "FB004-F01-S",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845388370"
+    },
+    {
+      "item_code": "FB005-F01-L",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845281370"
+    },
+    {
+      "item_code": "FB025",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845282370"
+    },
+    {
+      "item_code": "FC001-F1-S1",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845283370"
+    },
+    {
+      "item_code": "FC001-F11-S1",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845386370"
+    },
+    {
+      "item_code": "FC001-F11-S2",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845446370"
+    },
+    {
+      "item_code": "FC001-F13-S3",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845473370"
+    },
+    {
+      "item_code": "FC001-F14-S1",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845284370"
+    },
+    {
+      "item_code": "FC001-F15-S1",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845495370"
+    },
+    {
+      "item_code": "FC001-F15-S2",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845488370"
+    },
+    {
+      "item_code": "FC001-F17",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845285370"
+    },
+    {
+      "item_code": "FC001-F17-S5",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845462370"
+    },
+    {
+      "item_code": "FC001-F18-S3",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845479370"
+    },
+    {
+      "item_code": "FC001-F19",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845286370"
+    },
+    {
+      "item_code": "FC001-F2",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845287370"
+    },
+    {
+      "item_code": "FC001-F20",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845288370"
+    },
+    {
+      "item_code": "FC001-F21",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845289370"
+    },
+    {
+      "item_code": "FC001-F22",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845290370"
+    },
+    {
+      "item_code": "FC001-F24",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845480370"
+    },
+    {
+      "item_code": "FC001-F26",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845291370"
+    },
+    {
+      "item_code": "FC001-F27",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845292370"
+    },
+    {
+      "item_code": "FC001-F28",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845293370"
+    },
+    {
+      "item_code": "FC001-F29",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845294370"
+    },
+    {
+      "item_code": "FC001-F3",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845295370"
+    },
+    {
+      "item_code": "FC001-F30",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845493370"
+    },
+    {
+      "item_code": "FC001-F36",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845296370"
+    },
+    {
+      "item_code": "FC001-F5",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845297370"
+    },
+    {
+      "item_code": "FC001-F7",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845481370"
+    },
+    {
+      "item_code": "FC001-F8",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845298370"
+    },
+    {
+      "item_code": "FC003",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845527370"
+    },
+    {
+      "item_code": "FC004",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845526370"
+    },
+    {
+      "item_code": "FC007",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845518370"
+    },
+    {
+      "item_code": "FC028",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845484370"
+    },
+    {
+      "item_code": "FC029",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845512370"
+    },
+    {
+      "item_code": "FC030",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845504370"
+    },
+    {
+      "item_code": "FC037",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845474370"
+    },
+    {
+      "item_code": "FC039",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845469370"
+    },
+    {
+      "item_code": "FC040",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845522370"
+    },
+    {
+      "item_code": "FD001-S1-F10",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845299370"
+    },
+    {
+      "item_code": "FD001-S1-F13",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845300370"
+    },
+    {
+      "item_code": "FD001-S1-F15",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845301370"
+    },
+    {
+      "item_code": "FD001-S1-F22",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845302370"
+    },
+    {
+      "item_code": "FD001-S1-F23",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845408370"
+    },
+    {
+      "item_code": "FD001-S1-F9",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845303370"
+    },
+    {
+      "item_code": "FD001-S2-F10",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845530370"
+    },
+    {
+      "item_code": "FD001-S2-F13",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845304370"
+    },
+    {
+      "item_code": "FD001-S2-F14",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845542370"
+    },
+    {
+      "item_code": "FD001-S2-F15",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845305370"
+    },
+    {
+      "item_code": "FD001-S2-F22",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845393370"
+    },
+    {
+      "item_code": "FD001-S2-F23",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845398370"
+    },
+    {
+      "item_code": "FD001-S2-F9",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845417370"
+    },
+    {
+      "item_code": "FD002-L-F2",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845306370"
+    },
+    {
+      "item_code": "FD002-L-F4",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845390370"
+    },
+    {
+      "item_code": "FD002-S-F1",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845452370"
+    },
+    {
+      "item_code": "FD002-S-F2",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845307370"
+    },
+    {
+      "item_code": "FD002-S-F4",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845308370"
+    },
+    {
+      "item_code": "FD003-F2",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845309370"
+    },
+    {
+      "item_code": "FD003-F5",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845404370"
+    },
+    {
+      "item_code": "FD003-F9",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845310370"
+    },
+    {
+      "item_code": "FD009",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845311370"
+    },
+    {
+      "item_code": "FD010",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845412370"
+    },
+    {
+      "item_code": "FD012",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845411370"
+    },
+    {
+      "item_code": "FD013",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845444370"
+    },
+    {
+      "item_code": "FD014",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845312370"
+    },
+    {
+      "item_code": "FD015",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845313370"
+    },
+    {
+      "item_code": "FD016",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845441370"
+    },
+    {
+      "item_code": "FD037",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845539370"
+    },
+    {
+      "item_code": "FD038",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845531370"
+    },
+    {
+      "item_code": "FD041",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845565370"
+    },
+    {
+      "item_code": "FD042",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845521370"
+    },
+    {
+      "item_code": "FD043",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845505370"
+    },
+    {
+      "item_code": "FD045",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845546370"
+    },
+    {
+      "item_code": "FF001-F10-S1",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845387370"
+    },
+    {
+      "item_code": "FF001-F10-S2",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845314370"
+    },
+    {
+      "item_code": "FF001-F11-S2",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845420370"
+    },
+    {
+      "item_code": "FF001-F12-S1",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845425370"
+    },
+    {
+      "item_code": "FF001-F2-S1",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845389370"
+    },
+    {
+      "item_code": "FF001-F2-S2",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845315370"
+    },
+    {
+      "item_code": "FF001-F32-S1",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845432370"
+    },
+    {
+      "item_code": "FF001-F32-S2",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845502370"
+    },
+    {
+      "item_code": "FF001-F4-S1",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845316370"
+    },
+    {
+      "item_code": "FF001-F4-S2",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845317370"
+    },
+    {
+      "item_code": "FF001-F5-S1",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845490370"
+    },
+    {
+      "item_code": "FF001-F5-S2",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845524370"
+    },
+    {
+      "item_code": "FF001-F6-S1",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845403370"
+    },
+    {
+      "item_code": "FF001-F6-S2",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845318370"
+    },
+    {
+      "item_code": "FF001-F8-S1",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845319370"
+    },
+    {
+      "item_code": "FF001-F8-S2",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845392370"
+    },
+    {
+      "item_code": "FF002-F12",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845320370"
+    },
+    {
+      "item_code": "FF002-F5",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845397370"
+    },
+    {
+      "item_code": "FF002-F6",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845321370"
+    },
+    {
+      "item_code": "FF002-F8",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845322370"
+    },
+    {
+      "item_code": "FF002-F9",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845500370"
+    },
+    {
+      "item_code": "FF036",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845564370"
+    },
+    {
+      "item_code": "FF037",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845323370"
+    },
+    {
+      "item_code": "FI001-F1-P1-S1",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845560370"
+    },
+    {
+      "item_code": "FI001-F1-P1-S5",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845570370"
+    },
+    {
+      "item_code": "FI001-F10-P5-S5",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845528370"
+    },
+    {
+      "item_code": "FI001-F3-P3-S9",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845555370"
+    },
+    {
+      "item_code": "FI001-F3-P4-S6",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845551370"
+    },
+    {
+      "item_code": "FI001-F4-P4-S6",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845567370"
+    },
+    {
+      "item_code": "FI001-F5-P2-S5",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845569370"
+    },
+    {
+      "item_code": "FI001-F9-P5-S5",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845533370"
+    },
+    {
+      "item_code": "FI002-F3-P3-S6",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845571370"
+    },
+    {
+      "item_code": "FI002-F5-P1-S4",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845519370"
+    },
+    {
+      "item_code": "FI064",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845324370"
+    },
+    {
+      "item_code": "FI103",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845325370"
+    },
+    {
+      "item_code": "FI104",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845326370"
+    },
+    {
+      "item_code": "FJ001-P04-F19",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845549370"
+    },
+    {
+      "item_code": "FK001-F01",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845327370"
+    },
+    {
+      "item_code": "FK001-F02",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845414370"
+    },
+    {
+      "item_code": "FK001-F03",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845328370"
+    },
+    {
+      "item_code": "FK001-F04",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845329370"
+    },
+    {
+      "item_code": "FK001-F06",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845330370"
+    },
+    {
+      "item_code": "FK001-F07",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845413370"
+    },
+    {
+      "item_code": "FK001-F10",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845409370"
+    },
+    {
+      "item_code": "FK001-F11",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845331370"
+    },
+    {
+      "item_code": "FK001-F12",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845435370"
+    },
+    {
+      "item_code": "FK003-F01",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845384370"
+    },
+    {
+      "item_code": "FK003-F02",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845332370"
+    },
+    {
+      "item_code": "FK003-F04",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845437370"
+    },
+    {
+      "item_code": "FK005-F01",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845333370"
+    },
+    {
+      "item_code": "FK005-F02",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845407370"
+    },
+    {
+      "item_code": "FK005-F03",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845410370"
+    },
+    {
+      "item_code": "FK014",
+      "qty": 1,
+      "rate": 299.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845436370"
+    },
+    {
+      "item_code": "FK017",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845475370"
+    },
+    {
+      "item_code": "FL009",
+      "qty": 2,
+      "rate": 0.4,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845455370"
+    },
+    {
+      "item_code": "FL010",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845334370"
+    },
+    {
+      "item_code": "FL013",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845547370"
+    },
+    {
+      "item_code": "FL024",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845487370"
+    },
+    {
+      "item_code": "FL025",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845431370"
+    },
+    {
+      "item_code": "FL042",
+      "qty": 2,
+      "rate": 0.4,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845426370"
+    },
+    {
+      "item_code": "FL043",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845428370"
+    },
+    {
+      "item_code": "FL044",
+      "qty": 2,
+      "rate": 0.4,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845464370"
+    },
+    {
+      "item_code": "FL050",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845540370"
+    },
+    {
+      "item_code": "FL051",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845534370"
+    },
+    {
+      "item_code": "FM003",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845483370"
+    },
+    {
+      "item_code": "FM004",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845510370"
+    },
+    {
+      "item_code": "FM005",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845492370"
+    },
+    {
+      "item_code": "FM010",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845476370"
+    },
+    {
+      "item_code": "FM011",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845507370"
+    },
+    {
+      "item_code": "FM013",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845499370"
+    },
+    {
+      "item_code": "FM014",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845467370"
+    },
+    {
+      "item_code": "FM015",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845453370"
+    },
+    {
+      "item_code": "FM019",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845440370"
+    },
+    {
+      "item_code": "FM020",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845396370"
+    },
+    {
+      "item_code": "FM021",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845391370"
+    },
+    {
+      "item_code": "FM022",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845434370"
+    },
+    {
+      "item_code": "FM023",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845529370"
+    },
+    {
+      "item_code": "FM024",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845537370"
+    },
+    {
+      "item_code": "FM025",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845538370"
+    },
+    {
+      "item_code": "FM026",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845447370"
+    },
+    {
+      "item_code": "FM027",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845406370"
+    },
+    {
+      "item_code": "FM028",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845401370"
+    },
+    {
+      "item_code": "FM032",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845424370"
+    },
+    {
+      "item_code": "FM033",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845449370"
+    },
+    {
+      "item_code": "FM036",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845439370"
+    },
+    {
+      "item_code": "FM037",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845459370"
+    },
+    {
+      "item_code": "FM038",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845460370"
+    },
+    {
+      "item_code": "FM039",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845465370"
+    },
+    {
+      "item_code": "FM040",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845461370"
+    },
+    {
+      "item_code": "FM041",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845394370"
+    },
+    {
+      "item_code": "FM042",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845415370"
+    },
+    {
+      "item_code": "FM043",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845468370"
+    },
+    {
+      "item_code": "FM044",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845418370"
+    },
+    {
+      "item_code": "FM045",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845433370"
+    },
+    {
+      "item_code": "FM046",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845405370"
+    },
+    {
+      "item_code": "FM047",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845423370"
+    },
+    {
+      "item_code": "FM048",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845400370"
+    },
+    {
+      "item_code": "FM052",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845550370"
+    },
+    {
+      "item_code": "FM053",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845427370"
+    },
+    {
+      "item_code": "FM058",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845335370"
+    },
+    {
+      "item_code": "FM072",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845336370"
+    },
+    {
+      "item_code": "FM075",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845558370"
+    },
+    {
+      "item_code": "FM085",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845454370"
+    },
+    {
+      "item_code": "FM088",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845458370"
+    },
+    {
+      "item_code": "FM097",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845516370"
+    },
+    {
+      "item_code": "FN001-F1",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845501370"
+    },
+    {
+      "item_code": "FN001-F2",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845515370"
+    },
+    {
+      "item_code": "FN001-F3",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845337370"
+    },
+    {
+      "item_code": "FN001-F4",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845338370"
+    },
+    {
+      "item_code": "FN001-F6",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845339370"
+    },
+    {
+      "item_code": "FN002-F1-S1",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845568370"
+    },
+    {
+      "item_code": "FN002-F1-S2",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845340370"
+    },
+    {
+      "item_code": "FN002-F3-S1",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845552370"
+    },
+    {
+      "item_code": "FN002-F3-S2",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845554370"
+    },
+    {
+      "item_code": "FN002-F4-S1",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845541370"
+    },
+    {
+      "item_code": "FN002-F4-S2",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845525370"
+    },
+    {
+      "item_code": "FN002-F5-S1",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845561370"
+    },
+    {
+      "item_code": "FN002-F5-S2",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845566370"
+    },
+    {
+      "item_code": "FO001-F02-S01",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845402370"
+    },
+    {
+      "item_code": "FO001-F02-S02",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845341370"
+    },
+    {
+      "item_code": "FO001-F05-S01",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845438370"
+    },
+    {
+      "item_code": "FO001-F05-S02",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845342370"
+    },
+    {
+      "item_code": "FO001-F06-S01",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845343370"
+    },
+    {
+      "item_code": "FO001-F06-S02",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845395370"
+    },
+    {
+      "item_code": "FO001-F09-S01",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845344370"
+    },
+    {
+      "item_code": "FO001-F09-S02",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845345370"
+    },
+    {
+      "item_code": "FO001-F10-S01",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845346370"
+    },
+    {
+      "item_code": "FO001-F10-S02",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845347370"
+    },
+    {
+      "item_code": "FO002-F01",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845348370"
+    },
+    {
+      "item_code": "FO002-F02",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845349370"
+    },
+    {
+      "item_code": "FO002-F05",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845445370"
+    },
+    {
+      "item_code": "FO003",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845557370"
+    },
+    {
+      "item_code": "FO014",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845563370"
+    },
+    {
+      "item_code": "FO015",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845350370"
+    },
+    {
+      "item_code": "FO017",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845351370"
+    },
+    {
+      "item_code": "FO018",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845448370"
+    },
+    {
+      "item_code": "FO026",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845352370"
+    },
+    {
+      "item_code": "FO027",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845353370"
+    },
+    {
+      "item_code": "FP001-F1-T3",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845532370"
+    },
+    {
+      "item_code": "FP001-F1-T4",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845497370"
+    },
+    {
+      "item_code": "FP001-F1-T6",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845354370"
+    },
+    {
+      "item_code": "FP001-F2-T5",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845494370"
+    },
+    {
+      "item_code": "FP001-F6-T5",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845442370"
+    },
+    {
+      "item_code": "FP001-F9-T1",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845355370"
+    },
+    {
+      "item_code": "FP001-F9-T2",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845419370"
+    },
+    {
+      "item_code": "FP002-F1-T3-S8",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845466370"
+    },
+    {
+      "item_code": "FP002-F1-T4-S8",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845356370"
+    },
+    {
+      "item_code": "FP002-F1-T6-S2",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845357370"
+    },
+    {
+      "item_code": "FP002-F1-T6-S5",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845456370"
+    },
+    {
+      "item_code": "FP002-F12-T5-S2",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845470370"
+    },
+    {
+      "item_code": "FP002-F13-T5-S4",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845358370"
+    },
+    {
+      "item_code": "FP002-F3-T6-S2",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845486370"
+    },
+    {
+      "item_code": "FP002-F3-T6-S5",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845359370"
+    },
+    {
+      "item_code": "FP002-F7-T5-S2",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845451370"
+    },
+    {
+      "item_code": "FP002-F9-T1-S2",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845450370"
+    },
+    {
+      "item_code": "FP002-F9-T2-S1",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845477370"
+    },
+    {
+      "item_code": "FP002-F9-T2-S4",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845360370"
+    },
+    {
+      "item_code": "FP002-F9-T2-S6",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845361370"
+    },
+    {
+      "item_code": "FP002-F9-T3-S8",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845489370"
+    },
+    {
+      "item_code": "FP003-F1-T1",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845362370"
+    },
+    {
+      "item_code": "FP003-F1-T2",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845363370"
+    },
+    {
+      "item_code": "FP003-F1-T3",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845364370"
+    },
+    {
+      "item_code": "FP003-F3-T1",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845365370"
+    },
+    {
+      "item_code": "FP003-F4-T1",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845485370"
+    },
+    {
+      "item_code": "FP005",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845496370"
+    },
+    {
+      "item_code": "FR001-T1-S3",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845491370"
+    },
+    {
+      "item_code": "FR001-T2-S5",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845506370"
+    },
+    {
+      "item_code": "FR001-T3-S1",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845366370"
+    },
+    {
+      "item_code": "FR001-T3-S3",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845367370"
+    },
+    {
+      "item_code": "FR001-T4-S6",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845399370"
+    },
+    {
+      "item_code": "FS002-F12-S4",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845463370"
+    },
+    {
+      "item_code": "FS003-F2-S1",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845430370"
+    },
+    {
+      "item_code": "FS003-F2-S2",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845472370"
+    },
+    {
+      "item_code": "FS003-F2-S4",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845443370"
+    },
+    {
+      "item_code": "FS003-F3-S2",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845368370"
+    },
+    {
+      "item_code": "FS003-F3-S4",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845416370"
+    },
+    {
+      "item_code": "FS003-F9-S2",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845562370"
+    },
+    {
+      "item_code": "FS004-F10",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845369370"
+    },
+    {
+      "item_code": "FS004-F13",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845370370"
+    },
+    {
+      "item_code": "FS004-F14",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845382370"
+    },
+    {
+      "item_code": "FS004-F18",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845371370"
+    },
+    {
+      "item_code": "FS004-F19",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845372370"
+    },
+    {
+      "item_code": "FS004-F20",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845373370"
+    },
+    {
+      "item_code": "FS004-F21",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845374370"
+    },
+    {
+      "item_code": "FS004-F4",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845375370"
+    },
+    {
+      "item_code": "FS004-F6",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845376370"
+    },
+    {
+      "item_code": "FS004-F7",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845377370"
+    },
+    {
+      "item_code": "FS004-F8",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845378370"
+    },
+    {
+      "item_code": "FS005-F15-S3",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845478370"
+    },
+    {
+      "item_code": "FS005-F15-S4",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845511370"
+    },
+    {
+      "item_code": "FS005-F15-S5",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845457370"
+    },
+    {
+      "item_code": "FS005-F22",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845482370"
+    },
+    {
+      "item_code": "FS006-F1",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845379370"
+    },
+    {
+      "item_code": "FS006-F2",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845422370"
+    },
+    {
+      "item_code": "FS006-F4",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845421370"
+    },
+    {
+      "item_code": "FS006-F7",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845471370"
+    },
+    {
+      "item_code": "FV001-P02",
+      "qty": 0.083,
+      "rate": 12.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845509370"
+    },
+    {
+      "item_code": "FV001-P04",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845523370"
+    },
+    {
+      "item_code": "FV001-P06",
+      "qty": 0.166,
+      "rate": 6.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845513370"
+    },
+    {
+      "item_code": "FV001-P07",
+      "qty": 0.166,
+      "rate": 6.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845514370"
+    },
+    {
+      "item_code": "FV001-P09",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845503370"
+    },
+    {
+      "item_code": "FV002-P02",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845520370"
+    },
+    {
+      "item_code": "FV002-P04",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845545370"
+    },
+    {
+      "item_code": "FV002-P06",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845543370"
+    },
+    {
+      "item_code": "FV002-P07",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845536370"
+    },
+    {
+      "item_code": "FV002-P09",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845535370"
+    },
+    {
+      "item_code": "FV003-P02",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845544370"
+    },
+    {
+      "item_code": "FV003-P07",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845559370"
+    },
+    {
+      "item_code": "FV003-P09",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845556370"
+    },
+    {
+      "item_code": "FW001-P05",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845498370"
+    },
+    {
+      "item_code": "FW001-P07",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845508370"
+    },
+    {
+      "item_code": "FW003",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845380370"
+    },
+    {
+      "item_code": "Fk004-F04",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845381370"
+    },
+    {
+      "item_code": "Fk005-F04",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845429370"
+    },
+    {
+      "item_code": "IT0048-T177",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845517370"
+    },
+    {
+      "item_code": "IT0048-T178",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845553370"
+    },
+    {
+      "item_code": "RI012",
+      "qty": 1,
+      "rate": 1.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "0000-639335352845548370"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "shop": "CUST-SIR-0027",
+  "supplier": "SUP-IU-00002",
+  "posting_date": "2026-12-15",
+  "posting_time": "12:00:00",
+  "remarks": "RMS purchase invoice with stock update-EME-300-TEST",
+  "due_date": "2026-12-20",
+  "buying_price_list": "Default Buying",
+  "company": "Unit 6 Retail",
+  "rms_sales_invoice_number": null,
+  "chart_of_account": null,
+  "rms_reference_id": "RMS-PI-EME-3000020001-TEST",
+  "request_from": "RMS",
+  "taxes": {
+    "Withholding": 0.0
+  },
+  "items": [
+    {
+      "item_code": "FV001-P07",
+      "qty": 10,
+      "rate": 120,
+      "batch_no": "5618-639331109960359632",
+      "manufacturing_date": "2026-12-17",
+      "expiry_date": "2027-01-09",
+      "rms_delivery_no": "MAT-DN-2026-34401",
+      "rms_tax": 0
+    },
+    {
+      "item_code": "FV001-P09",
+      "qty": 10,
+      "rate": 100,
+      "batch_no": "5618-639331109959316448",
+      "manufacturing_date": "2026-12-17",
+      "expiry_date": "2027-01-09",
+      "rms_delivery_no": "MAT-DN-2026-34401",
+      "rms_tax": 0
+    },
+    {
+      "item_code": "FV002-P06",
+      "qty": 10,
+      "rate": 141.6,
+      "batch_no": "5618-639331109959962867",
+      "manufacturing_date": "2026-12-17",
+      "expiry_date": "2027-01-09",
+      "rms_delivery_no": "MAT-DN-2026-34401",
+      "rms_tax": 21.6
+    },
+    {
+      "item_code": "FV001-P07",
+      "qty": 10,
+      "rate": 120,
+      "batch_no": "5619-639331110317894869",
+      "manufacturing_date": "2026-12-17",
+      "expiry_date": "2027-01-09",
+      "rms_delivery_no": "MAT-DN-2026-34402",
+      "rms_tax": 0
+    },
+    {
+      "item_code": "FV001-P09",
+      "qty": 10,
+      "rate": 100,
+      "batch_no": "5619-639331110316089996",
+      "manufacturing_date": "2026-12-17",
+      "expiry_date": "2027-01-09",
+      "rms_delivery_no": "MAT-DN-2026-34402",
+      "rms_tax": 0
+    },
+    {
+      "item_code": "FV002-P06",
+      "qty": 10,
+      "rate": 141.6,
+      "batch_no": "5619-639331110317487203",
+      "manufacturing_date": "2026-12-17",
+      "expiry_date": "2027-01-09",
+      "rms_delivery_no": "MAT-DN-2026-34402",
+      "rms_tax": 21.6
+    }
+  ]
+}

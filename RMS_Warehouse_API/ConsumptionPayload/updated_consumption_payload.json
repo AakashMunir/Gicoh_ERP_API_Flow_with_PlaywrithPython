@@ -1,0 +1,25 @@
+{
+  "shop": "CUST-SIR-0027",
+  "supplier": null,
+  "posting_date": "2026-10-15",
+  "posting_time": "08:00:00",
+  "remarks": "RMS Consumption 2026-10-15",
+  "due_date": "2026-10-20",
+  "buying_price_list": null,
+  "company": "Unit 6 Retail",
+  "rms_sales_invoice_number": "RMS-SI-2026-504",
+  "chart_of_account": "11.01.14.001 - Entertainment Expenses - U6R",
+  "taxes": null,
+  "items": [
+    {
+      "item_code": "FW003",
+      "qty": 1,
+      "rate": 180,
+      "batch_no": "4299-639259420069358070",
+      "manufacturing_date": null,
+      "expiry_date": null,
+      "rms_delivery_no": null,
+      "rms_tax": null
+    }
+  ]
+}

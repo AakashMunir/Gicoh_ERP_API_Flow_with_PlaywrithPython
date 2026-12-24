@@ -1,0 +1,121 @@
+{
+  "shop": "CUST-SIR-0072",
+  "rms_sales_invoice_number": "RMS-12000012",
+  "posting_date": "2026-12-28",
+  "posting_time": "18:46:45",
+  "remarks": "RMS sale sync 2026-12-28",
+  "due_date": "2026-12-30",
+  "company": "Unit 6 Retail",
+  "rms_reference_id": "RMS-120",
+  "request_from": "RMS",
+  "rms_sales_return_number": null,
+  "taxes": {
+    "POS Fee": 1,
+    "Sales Promotions": 0,
+    "Loyalty Expense": 0,
+    "Home Delivery Income": 0,
+    "Home Delivery Expenses": 0,
+    "Entertainment Expenses": 0,
+    "Sales Tax": 0,
+    "Other Income": 0
+  },
+  "rms_discount_item": [],
+  "items": [
+    {
+      "item_code": "FB002-F01-L",
+      "qty": 10,
+      "rate": 129.8,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "5616-639331108911686933"
+    },
+    {
+      "item_code": "FB002-F01-L",
+      "qty": 5,
+      "rate": 129.8,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "5617-639331109410695959"
+    },
+    {
+      "item_code": "FB002-F01-S",
+      "qty": 10,
+      "rate": 106.2,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "5616-639331108912258069"
+    },
+    {
+      "item_code": "FB002-F01-S",
+      "qty": 5,
+      "rate": 106.2,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "5617-639331109411209812"
+    },
+    {
+      "item_code": "FL010",
+      "qty": 10,
+      "rate": 177,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "5620-639331110524369919"
+    },
+    {
+      "item_code": "FL010",
+      "qty": 5,
+      "rate": 177,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "5621-639331110705313233"
+    },
+    {
+      "item_code": "FV001-P07",
+      "qty": 10,
+      "rate": 165.2,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "5618-639331109960359632"
+    },
+    {
+      "item_code": "FV001-P07",
+      "qty": 5,
+      "rate": 165.2,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "5619-639331110317894869"
+    },
+    {
+      "item_code": "FV001-P09",
+      "qty": 10,
+      "rate": 220,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "5618-639331109959316448"
+    },
+    {
+      "item_code": "FV001-P09",
+      "qty": 5,
+      "rate": 220,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "5619-639331110316089996"
+    },
+    {
+      "item_code": "FW003",
+      "qty": 10,
+      "rate": 188.8,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "5616-639331109082632825"
+    },
+    {
+      "item_code": "FW003",
+      "qty": 5,
+      "rate": 188.8,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "5617-639331109572290034"
+    }
+  ]
+}

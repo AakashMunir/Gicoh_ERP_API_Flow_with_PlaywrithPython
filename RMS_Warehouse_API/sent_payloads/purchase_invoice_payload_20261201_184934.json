@@ -1,0 +1,1318 @@
+{
+    "shop": "CUST-SIR-0027",
+    "supplier": "SUP-IU-00002",
+    "posting_date": "2026-09-25",
+    "posting_time": "06:45:01",
+    "remarks": "RMS purchase invoice with stock update-2026-09-25",
+    "due_date": "2026-09-30",
+    "rms_reference_id": "1000003",
+    "buying_price_list": "Default Buying",
+    "company": "Unit 6 Retail",
+    "rms_sales_invoice_number": null,
+    "chart_of_account": null,
+    "taxes": {
+        "Withholding": 0
+    },
+    "items": [
+        {
+            "item_code": "FK005-F01",
+            "qty": 21,
+            "rate": 120,
+            "batch_no": "9401-639317297749584702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-10-31",
+            "rms_delivery_no": "MAT-DN-2026-34276",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FP003-F1-T1",
+            "qty": 50,
+            "rate": 100,
+            "batch_no": "9401-639317297749585702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-10-31",
+            "rms_delivery_no": "MAT-DN-2026-34276",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FP003-F1-T2",
+            "qty": 20,
+            "rate": 88,
+            "batch_no": "9401-639317297749586702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-10-31",
+            "rms_delivery_no": "MAT-DN-2026-34276",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FP003-F1-T3",
+            "qty": 104,
+            "rate": 56,
+            "batch_no": "9401-639317297749587702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-10-31",
+            "rms_delivery_no": "MAT-DN-2026-34276",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FP003-F3-T1",
+            "qty": 50,
+            "rate": 112,
+            "batch_no": "9401-639317297749588702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-10-31",
+            "rms_delivery_no": "MAT-DN-2026-34276",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FS003-F3-S2",
+            "qty": 24,
+            "rate": 128,
+            "batch_no": "9401-639317297749589702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-10-31",
+            "rms_delivery_no": "MAT-DN-2026-34276",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FS006-F1",
+            "qty": 9,
+            "rate": 240,
+            "batch_no": "9401-639317297749590702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-10-31",
+            "rms_delivery_no": "MAT-DN-2026-34276",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FC001-F1-S1",
+            "qty": 2,
+            "rate": 1120,
+            "batch_no": "9494-639317297749591702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-10-31",
+            "rms_delivery_no": "MAT-DN-2026-34275",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FC001-F14-S1",
+            "qty": 2,
+            "rate": 1120,
+            "batch_no": "9494-639317297749592702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-10-31",
+            "rms_delivery_no": "MAT-DN-2026-34275",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FC001-F17",
+            "qty": 2,
+            "rate": 1120,
+            "batch_no": "9494-639317297749593702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-10-31",
+            "rms_delivery_no": "MAT-DN-2026-34275",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FC001-F19",
+            "qty": 2,
+            "rate": 1120,
+            "batch_no": "9494-639317297749594702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-10-31",
+            "rms_delivery_no": "MAT-DN-2026-34275",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FC001-F2",
+            "qty": 2,
+            "rate": 1120,
+            "batch_no": "9494-639317297749595702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-10-31",
+            "rms_delivery_no": "MAT-DN-2026-34275",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FC001-F20",
+            "qty": 2,
+            "rate": 1120,
+            "batch_no": "9494-639317297749596702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-10-31",
+            "rms_delivery_no": "MAT-DN-2026-34275",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FC001-F21",
+            "qty": 2,
+            "rate": 1120,
+            "batch_no": "9494-639317297749597702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-10-31",
+            "rms_delivery_no": "MAT-DN-2026-34275",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FC001-F22",
+            "qty": 2,
+            "rate": 1120,
+            "batch_no": "9494-639317297749598702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-10-31",
+            "rms_delivery_no": "MAT-DN-2026-34275",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FC001-F26",
+            "qty": 2,
+            "rate": 1120,
+            "batch_no": "9494-639317297749599702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-10-31",
+            "rms_delivery_no": "MAT-DN-2026-34275",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FC001-F27",
+            "qty": 2,
+            "rate": 1120,
+            "batch_no": "9494-639317297749600702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-10-31",
+            "rms_delivery_no": "MAT-DN-2026-34275",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FC001-F28",
+            "qty": 2,
+            "rate": 1120,
+            "batch_no": "9494-639317297749601702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-10-31",
+            "rms_delivery_no": "MAT-DN-2026-34275",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FC001-F29",
+            "qty": 2,
+            "rate": 1120,
+            "batch_no": "9494-639317297749602702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-10-31",
+            "rms_delivery_no": "MAT-DN-2026-34275",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FC001-F3",
+            "qty": 2,
+            "rate": 1120,
+            "batch_no": "9494-639317297749603702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-10-31",
+            "rms_delivery_no": "MAT-DN-2026-34275",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FC001-F36",
+            "qty": 2,
+            "rate": 1120,
+            "batch_no": "9494-639317297749604702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-10-31",
+            "rms_delivery_no": "MAT-DN-2026-34275",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FC001-F5",
+            "qty": 2,
+            "rate": 1120,
+            "batch_no": "9494-639317297749605702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-10-31",
+            "rms_delivery_no": "MAT-DN-2026-34275",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FC001-F8",
+            "qty": 2,
+            "rate": 1120,
+            "batch_no": "9494-639317297749606702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-10-31",
+            "rms_delivery_no": "MAT-DN-2026-34275",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FN001-F3",
+            "qty": 2,
+            "rate": 1600,
+            "batch_no": "9494-639317297749607702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-11-30",
+            "rms_delivery_no": "MAT-DN-2026-34274",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FN001-F4",
+            "qty": 2,
+            "rate": 1040,
+            "batch_no": "9494-639317297749608702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-11-30",
+            "rms_delivery_no": "MAT-DN-2026-34274",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FN001-F6",
+            "qty": 2,
+            "rate": 1120,
+            "batch_no": "9494-639317297749609702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-11-30",
+            "rms_delivery_no": "MAT-DN-2026-34274",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FN002-F1-S2",
+            "qty": 10,
+            "rate": 200,
+            "batch_no": "9494-639317297749610702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-11-30",
+            "rms_delivery_no": "MAT-DN-2026-34274",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FP001-F1-T6",
+            "qty": 3,
+            "rate": 1120,
+            "batch_no": "9494-639317297749611702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-10-31",
+            "rms_delivery_no": "MAT-DN-2026-34275",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FP001-F9-T1",
+            "qty": 2,
+            "rate": 1120,
+            "batch_no": "9494-639317297749612702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-10-31",
+            "rms_delivery_no": "MAT-DN-2026-34275",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FP002-F1-T4-S8",
+            "qty": 2,
+            "rate": 319.2,
+            "batch_no": "9494-639317297749613702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-10-31",
+            "rms_delivery_no": "MAT-DN-2026-34275",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FP002-F1-T6-S2",
+            "qty": 4,
+            "rate": 280,
+            "batch_no": "9494-639317297749614702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-10-31",
+            "rms_delivery_no": "MAT-DN-2026-34275",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FP002-F13-T5-S4",
+            "qty": 2,
+            "rate": 360,
+            "batch_no": "9494-639317297749615702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-10-31",
+            "rms_delivery_no": "MAT-DN-2026-34275",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FP002-F3-T6-S5",
+            "qty": 2,
+            "rate": 560,
+            "batch_no": "9494-639317297749616702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-10-31",
+            "rms_delivery_no": "MAT-DN-2026-34275",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FP002-F9-T2-S4",
+            "qty": 2,
+            "rate": 448,
+            "batch_no": "9494-639317297749617702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-10-31",
+            "rms_delivery_no": "MAT-DN-2026-34275",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FP002-F9-T2-S6",
+            "qty": 2,
+            "rate": 896,
+            "batch_no": "9494-639317297749618702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-10-31",
+            "rms_delivery_no": "MAT-DN-2026-34275",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FR001-T3-S1",
+            "qty": 12,
+            "rate": 144,
+            "batch_no": "9494-639317297749619702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-10-31",
+            "rms_delivery_no": "MAT-DN-2026-34275",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FR001-T3-S3",
+            "qty": 24,
+            "rate": 200,
+            "batch_no": "9494-639317297749620702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-10-31",
+            "rms_delivery_no": "MAT-DN-2026-34275",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FB002-F01-L",
+            "qty": 40,
+            "rate": 168,
+            "batch_no": "1135-639317297749621702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-30",
+            "rms_delivery_no": "MAT-DN-2026-34273",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FB002-F01-S",
+            "qty": 10,
+            "rate": 96,
+            "batch_no": "1135-639317297749622702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-30",
+            "rms_delivery_no": "MAT-DN-2026-34273",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FB002-F01-XL",
+            "qty": 3,
+            "rate": 176,
+            "batch_no": "1135-639317297749623702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-30",
+            "rms_delivery_no": "MAT-DN-2026-34273",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FB002-F01-XS",
+            "qty": 5,
+            "rate": 44,
+            "batch_no": "1135-639317297749624702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-30",
+            "rms_delivery_no": "MAT-DN-2026-34273",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FB002-F02-S",
+            "qty": 20,
+            "rate": 104,
+            "batch_no": "1135-639317297749625702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-30",
+            "rms_delivery_no": "MAT-DN-2026-34273",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FB003-F01-L",
+            "qty": 5,
+            "rate": 44,
+            "batch_no": "1135-639317297749626702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-30",
+            "rms_delivery_no": "MAT-DN-2026-34273",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FB003-F01-S",
+            "qty": 10,
+            "rate": 60,
+            "batch_no": "1135-639317297749627702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-30",
+            "rms_delivery_no": "MAT-DN-2026-34273",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FB003-F02-S",
+            "qty": 5,
+            "rate": 52,
+            "batch_no": "1135-639317297749628702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-30",
+            "rms_delivery_no": "MAT-DN-2026-34273",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FB003-F03-S",
+            "qty": 5,
+            "rate": 68,
+            "batch_no": "1135-639317297749629702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-30",
+            "rms_delivery_no": "MAT-DN-2026-34273",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FB005-F01-L",
+            "qty": 5,
+            "rate": 96,
+            "batch_no": "1135-639317297749630702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-30",
+            "rms_delivery_no": "MAT-DN-2026-34273",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FB025",
+            "qty": 5,
+            "rate": 36,
+            "batch_no": "1135-639317297749631702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-30",
+            "rms_delivery_no": "MAT-DN-2026-34273",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FD001-S1-F10",
+            "qty": 1,
+            "rate": 640,
+            "batch_no": "2878-639317297749632702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-30",
+            "rms_delivery_no": "MAT-DN-2026-34272",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FD001-S1-F13",
+            "qty": 1,
+            "rate": 640,
+            "batch_no": "2878-639317297749633702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-30",
+            "rms_delivery_no": "MAT-DN-2026-34272",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FD001-S1-F15",
+            "qty": 1,
+            "rate": 640,
+            "batch_no": "2878-639317297749634702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-30",
+            "rms_delivery_no": "MAT-DN-2026-34272",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FD001-S1-F22",
+            "qty": 1,
+            "rate": 640,
+            "batch_no": "2878-639317297749635702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-30",
+            "rms_delivery_no": "MAT-DN-2026-34272",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FD001-S1-F9",
+            "qty": 1,
+            "rate": 640,
+            "batch_no": "2878-639317297749636702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-30",
+            "rms_delivery_no": "MAT-DN-2026-34272",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FD001-S2-F13",
+            "qty": 1,
+            "rate": 1200,
+            "batch_no": "2878-639317297749637702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-30",
+            "rms_delivery_no": "MAT-DN-2026-34272",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FD001-S2-F15",
+            "qty": 1,
+            "rate": 1040,
+            "batch_no": "2878-639317297749638702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-30",
+            "rms_delivery_no": "MAT-DN-2026-34272",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FD002-L-F2",
+            "qty": 2,
+            "rate": 520,
+            "batch_no": "2878-639317297749639702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-30",
+            "rms_delivery_no": "MAT-DN-2026-34272",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FD002-S-F2",
+            "qty": 2,
+            "rate": 312,
+            "batch_no": "2878-639317297749640702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-30",
+            "rms_delivery_no": "MAT-DN-2026-34272",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FD002-S-F4",
+            "qty": 4,
+            "rate": 280,
+            "batch_no": "2878-639317297749641702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-30",
+            "rms_delivery_no": "MAT-DN-2026-34272",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FD003-F2",
+            "qty": 4,
+            "rate": 200,
+            "batch_no": "2878-639317297749642702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-30",
+            "rms_delivery_no": "MAT-DN-2026-34272",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FD003-F9",
+            "qty": 5,
+            "rate": 96,
+            "batch_no": "2878-639317297749643702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-30",
+            "rms_delivery_no": "MAT-DN-2026-34272",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FD009",
+            "qty": 2,
+            "rate": 520,
+            "batch_no": "2878-639317297749644702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-30",
+            "rms_delivery_no": "MAT-DN-2026-34272",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FD014",
+            "qty": 1,
+            "rate": 1200,
+            "batch_no": "2878-639317297749645702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-30",
+            "rms_delivery_no": "MAT-DN-2026-34272",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FD015",
+            "qty": 2,
+            "rate": 240,
+            "batch_no": "2878-639317297749646702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-30",
+            "rms_delivery_no": "MAT-DN-2026-34272",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FF001-F10-S2",
+            "qty": 1,
+            "rate": 1320,
+            "batch_no": "2878-639317297749647702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-30",
+            "rms_delivery_no": "MAT-DN-2026-34271",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FF001-F2-S2",
+            "qty": 1,
+            "rate": 1320,
+            "batch_no": "2878-639317297749648702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-30",
+            "rms_delivery_no": "MAT-DN-2026-34271",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FF001-F4-S1",
+            "qty": 1,
+            "rate": 720,
+            "batch_no": "2878-639317297749649702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-30",
+            "rms_delivery_no": "MAT-DN-2026-34271",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FF001-F4-S2",
+            "qty": 1,
+            "rate": 1320,
+            "batch_no": "2878-639317297749650702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-30",
+            "rms_delivery_no": "MAT-DN-2026-34271",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FF001-F6-S2",
+            "qty": 1,
+            "rate": 1320,
+            "batch_no": "2878-639317297749651702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-30",
+            "rms_delivery_no": "MAT-DN-2026-34271",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FF001-F8-S1",
+            "qty": 1,
+            "rate": 720,
+            "batch_no": "2878-639317297749652702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-30",
+            "rms_delivery_no": "MAT-DN-2026-34271",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FF002-F12",
+            "qty": 10,
+            "rate": 112,
+            "batch_no": "2878-639317297749653702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-30",
+            "rms_delivery_no": "MAT-DN-2026-34271",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FF002-F6",
+            "qty": 2,
+            "rate": 96,
+            "batch_no": "2878-639317297749654702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-30",
+            "rms_delivery_no": "MAT-DN-2026-34271",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FF002-F8",
+            "qty": 2,
+            "rate": 96,
+            "batch_no": "2878-639317297749655702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-30",
+            "rms_delivery_no": "MAT-DN-2026-34271",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FF037",
+            "qty": 2,
+            "rate": 48,
+            "batch_no": "2878-639317297749656702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-30",
+            "rms_delivery_no": "MAT-DN-2026-34271",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FK001-F01",
+            "qty": 18,
+            "rate": 184,
+            "batch_no": "2878-639317297749657702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-30",
+            "rms_delivery_no": "MAT-DN-2026-34272",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FK001-F03",
+            "qty": 5,
+            "rate": 200,
+            "batch_no": "2878-639317297749658702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-30",
+            "rms_delivery_no": "MAT-DN-2026-34272",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FW003",
+            "qty": 5,
+            "rate": 200,
+            "batch_no": "2878-639317297749659702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-30",
+            "rms_delivery_no": "MAT-DN-2026-34272",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FK001-F04",
+            "qty": 2,
+            "rate": 160,
+            "batch_no": "2878-639317297749660702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-30",
+            "rms_delivery_no": "MAT-DN-2026-34272",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FK001-F06",
+            "qty": 2,
+            "rate": 112,
+            "batch_no": "2878-639317297749661702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-30",
+            "rms_delivery_no": "MAT-DN-2026-34272",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FK001-F11",
+            "qty": 12,
+            "rate": 152,
+            "batch_no": "2878-639317297749662702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-30",
+            "rms_delivery_no": "MAT-DN-2026-34272",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FK003-F02",
+            "qty": 5,
+            "rate": 160,
+            "batch_no": "2878-639317297749663702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-30",
+            "rms_delivery_no": "MAT-DN-2026-34272",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "Fk004-F04",
+            "qty": 2,
+            "rate": 176,
+            "batch_no": "2878-639317297749664702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-30",
+            "rms_delivery_no": "MAT-DN-2026-34272",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FM058",
+            "qty": 6,
+            "rate": 1200,
+            "batch_no": "2878-639317297749665702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-30",
+            "rms_delivery_no": "MAT-DN-2026-34272",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FM058",
+            "qty": 4,
+            "rate": 1200,
+            "batch_no": "2878-639317297749666702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-30",
+            "rms_delivery_no": "MAT-DN-2026-34272",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FM058",
+            "qty": 4,
+            "rate": 1200,
+            "batch_no": "2878-639317297749667702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-30",
+            "rms_delivery_no": "MAT-DN-2026-34272",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FM058",
+            "qty": 2,
+            "rate": 1200,
+            "batch_no": "2878-639317297749668702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-30",
+            "rms_delivery_no": "MAT-DN-2026-34272",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FM058",
+            "qty": 2,
+            "rate": 1200,
+            "batch_no": "2878-639317297749669702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-30",
+            "rms_delivery_no": "MAT-DN-2026-34272",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FM058",
+            "qty": 2,
+            "rate": 1200,
+            "batch_no": "2878-639317297749670702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-30",
+            "rms_delivery_no": "MAT-DN-2026-34272",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FM058",
+            "qty": 2,
+            "rate": 1200,
+            "batch_no": "2878-639317297749671702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-30",
+            "rms_delivery_no": "MAT-DN-2026-34272",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FM058",
+            "qty": 2,
+            "rate": 1200,
+            "batch_no": "2878-639317297749672702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-30",
+            "rms_delivery_no": "MAT-DN-2026-34272",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FM072",
+            "qty": 2,
+            "rate": 1440,
+            "batch_no": "2878-639317297749673702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-30",
+            "rms_delivery_no": "MAT-DN-2026-34272",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FM072",
+            "qty": 2,
+            "rate": 1440,
+            "batch_no": "2878-639317297749674702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-30",
+            "rms_delivery_no": "MAT-DN-2026-34272",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FM072",
+            "qty": 2,
+            "rate": 1440,
+            "batch_no": "2878-639317297749675702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-30",
+            "rms_delivery_no": "MAT-DN-2026-34272",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FO001-F02-S02",
+            "qty": 1,
+            "rate": 1600,
+            "batch_no": "2878-639317297749676702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-30",
+            "rms_delivery_no": "MAT-DN-2026-34271",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FO001-F05-S02",
+            "qty": 1,
+            "rate": 1600,
+            "batch_no": "2878-639317297749677702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-30",
+            "rms_delivery_no": "MAT-DN-2026-34271",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FO001-F06-S01",
+            "qty": 1,
+            "rate": 880,
+            "batch_no": "2878-639317297749678702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-30",
+            "rms_delivery_no": "MAT-DN-2026-34271",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FO001-F09-S01",
+            "qty": 1,
+            "rate": 880,
+            "batch_no": "2878-639317297749679702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-30",
+            "rms_delivery_no": "MAT-DN-2026-34271",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FO001-F09-S02",
+            "qty": 1,
+            "rate": 1600,
+            "batch_no": "2878-639317297749680702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-30",
+            "rms_delivery_no": "MAT-DN-2026-34271",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FO001-F10-S01",
+            "qty": 1,
+            "rate": 880,
+            "batch_no": "2878-639317297749681702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-30",
+            "rms_delivery_no": "MAT-DN-2026-34271",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FO001-F10-S02",
+            "qty": 1,
+            "rate": 1600,
+            "batch_no": "2878-639317297749682702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-30",
+            "rms_delivery_no": "MAT-DN-2026-34271",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FO002-F01",
+            "qty": 4,
+            "rate": 160,
+            "batch_no": "2878-639317297749683702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-30",
+            "rms_delivery_no": "MAT-DN-2026-34271",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FO002-F02",
+            "qty": 2,
+            "rate": 160,
+            "batch_no": "2878-639317297749684702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-30",
+            "rms_delivery_no": "MAT-DN-2026-34271",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FO015",
+            "qty": 1,
+            "rate": 1600,
+            "batch_no": "2878-639317297749685702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-30",
+            "rms_delivery_no": "MAT-DN-2026-34271",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FO017",
+            "qty": 1,
+            "rate": 880,
+            "batch_no": "2878-639317297749686702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-30",
+            "rms_delivery_no": "MAT-DN-2026-34271",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FO026",
+            "qty": 2,
+            "rate": 160,
+            "batch_no": "2878-639317297749687702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-30",
+            "rms_delivery_no": "MAT-DN-2026-34271",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FO027",
+            "qty": 2,
+            "rate": 160,
+            "batch_no": "2878-639317297749688702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-30",
+            "rms_delivery_no": "MAT-DN-2026-34271",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FS004-F10",
+            "qty": 4,
+            "rate": 80,
+            "batch_no": "2878-639317297749689702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-30",
+            "rms_delivery_no": "MAT-DN-2026-34272",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FS004-F13",
+            "qty": 20,
+            "rate": 104,
+            "batch_no": "2878-639317297749690702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-30",
+            "rms_delivery_no": "MAT-DN-2026-34272",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FS004-F18",
+            "qty": 2,
+            "rate": 96,
+            "batch_no": "2878-639317297749691702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-30",
+            "rms_delivery_no": "MAT-DN-2026-34272",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FS004-F19",
+            "qty": 2,
+            "rate": 72,
+            "batch_no": "2878-639317297749692702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-30",
+            "rms_delivery_no": "MAT-DN-2026-34272",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FS004-F20",
+            "qty": 4,
+            "rate": 96,
+            "batch_no": "2878-639317297749693702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-30",
+            "rms_delivery_no": "MAT-DN-2026-34272",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FS004-F21",
+            "qty": 4,
+            "rate": 120,
+            "batch_no": "2878-639317297749694702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-30",
+            "rms_delivery_no": "MAT-DN-2026-34272",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FS004-F4",
+            "qty": 5,
+            "rate": 96,
+            "batch_no": "2878-639317297749695702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-30",
+            "rms_delivery_no": "MAT-DN-2026-34272",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FS004-F6",
+            "qty": 2,
+            "rate": 176,
+            "batch_no": "2878-639317297749696702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-30",
+            "rms_delivery_no": "MAT-DN-2026-34272",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FS004-F7",
+            "qty": 2,
+            "rate": 200,
+            "batch_no": "2878-639317297749697702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-30",
+            "rms_delivery_no": "MAT-DN-2026-34272",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FS004-F8",
+            "qty": 4,
+            "rate": 96,
+            "batch_no": "2878-639317297749698702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-30",
+            "rms_delivery_no": "MAT-DN-2026-34272",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FW003",
+            "qty": 284,
+            "rate": 180,
+            "batch_no": "4299-639317297749699702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-29",
+            "rms_delivery_no": "MAT-DN-2026-34270",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FM058",
+            "qty": 10,
+            "rate": 1200,
+            "batch_no": "4571-639317297749700702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-28",
+            "rms_delivery_no": "MAT-DN-2026-34269",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FM058",
+            "qty": 8,
+            "rate": 1200,
+            "batch_no": "4571-639317297749701702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-28",
+            "rms_delivery_no": "MAT-DN-2026-34269",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FM058",
+            "qty": 4,
+            "rate": 1200,
+            "batch_no": "4571-639317297749702702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-28",
+            "rms_delivery_no": "MAT-DN-2026-34269",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FM058",
+            "qty": 4,
+            "rate": 1200,
+            "batch_no": "4571-639317297749703702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-28",
+            "rms_delivery_no": "MAT-DN-2026-34269",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FM058",
+            "qty": 2,
+            "rate": 1200,
+            "batch_no": "4571-639317297749704702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-28",
+            "rms_delivery_no": "MAT-DN-2026-34269",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FM058",
+            "qty": 2,
+            "rate": 1200,
+            "batch_no": "4571-639317297749705702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-28",
+            "rms_delivery_no": "MAT-DN-2026-34269",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FM058",
+            "qty": 2,
+            "rate": 1200,
+            "batch_no": "4571-639317297749706702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-28",
+            "rms_delivery_no": "MAT-DN-2026-34269",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FM058",
+            "qty": 2,
+            "rate": 1200,
+            "batch_no": "4571-639317297749707702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-28",
+            "rms_delivery_no": "MAT-DN-2026-34269",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FM058",
+            "qty": 2,
+            "rate": 1200,
+            "batch_no": "4571-639317297749708702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-28",
+            "rms_delivery_no": "MAT-DN-2026-34269",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FM058",
+            "qty": 2,
+            "rate": 1200,
+            "batch_no": "4571-639317297749709702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-28",
+            "rms_delivery_no": "MAT-DN-2026-34269",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FM058",
+            "qty": 2,
+            "rate": 1200,
+            "batch_no": "4571-639317297749710702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-28",
+            "rms_delivery_no": "MAT-DN-2026-34269",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FM058",
+            "qty": 2,
+            "rate": 1200,
+            "batch_no": "4571-639317297749711702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-28",
+            "rms_delivery_no": "MAT-DN-2026-34269",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FM072",
+            "qty": 2,
+            "rate": 1440,
+            "batch_no": "4571-639317297749712702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-28",
+            "rms_delivery_no": "MAT-DN-2026-34269",
+            "rms_tax": 0
+        },
+        {
+            "item_code": "FM072",
+            "qty": 2,
+            "rate": 1440,
+            "batch_no": "4571-639317297749713702",
+            "manufacturing_date": "2026-09-26",
+            "expiry_date": "2026-09-28",
+            "rms_delivery_no": "MAT-DN-2026-34269",
+            "rms_tax": 0
+        }
+    ]
+}

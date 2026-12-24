@@ -1,0 +1,32 @@
+{
+  "shop": "CUST-SIR-0027",
+  "rms_sales_invoice_number": "ACC-SINV-2026-47845",
+  "posting_date": "2026-12-15",
+  "posting_time": "17:48:33",
+  "remarks": "RMS sales return sync 2026-12-15",
+  "due_date": "2026-12-16",
+  "company": "Unit 6 Retail",
+  "rms_reference_id": "RMS-600001",
+  "request_from": "RMS",
+  "rms_sales_return_number": "RMS-SR-2026-95",
+  "taxes": null,
+  "rms_discount_item": null,
+  "items": [
+    {
+      "item_code": "FB002-F01-L",
+      "qty": 1,
+      "rate": 168.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "1135-639317158405641690"
+    },
+    {
+      "item_code": "Fk004-F04",
+      "qty": 1,
+      "rate": 176.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "2878-639317157540791550"
+    }
+  ]
+}

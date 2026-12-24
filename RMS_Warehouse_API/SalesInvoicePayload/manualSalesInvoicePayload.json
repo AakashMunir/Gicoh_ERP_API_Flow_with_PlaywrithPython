@@ -1,0 +1,81 @@
+{
+  "shop": "CUST-SIR-0027",
+  "rms_sales_invoice_number": "RMS-SI-202612000000032",
+  "posting_date": "2026-12-15",
+  "posting_time": "08:15:00",
+  "remarks": "RMS sale sync 2026-12-15",
+  "due_date": "2026-12-16",
+  "company": "Unit 6 Retail",
+  "taxes": {
+    "POS Fee": 744,
+    "Sales Promotions": -5362,
+    "Loyalty Expense": -1077,
+    "Home Delivery Income": 750,
+    "Home Delivery Expenses": -800,
+    "Entertainment Expenses": 0,
+    "Sales Tax": 0,
+    "Other Income": 0
+  },
+  "rms_discount_item": [
+    {
+      "item_code": "NG356",
+      "item_name": "Non Woven Bag general 15 x 18 Fabric",
+      "discount": 28
+    },
+    {
+      "item_code": "NG357",
+      "item_name": "Non Woven Bag general 18 x 22 Fabric",
+      "discount": 5334
+    }
+  ],
+  "items": [
+    {
+      "item_code": "FB002-F01-L",
+      "qty": 40,
+      "rate": 168.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "1135-639317157540748550"
+    },
+    {
+      "item_code": "FB002-F01-L",
+      "qty": 40,
+      "rate": 168.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "1135-639317158405641690"
+    },
+    {
+      "item_code": "FW003",
+      "qty": 284,
+      "rate": 180.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "4299-639317167386807800"
+    },
+    {
+      "item_code": "Fk004-F04",
+      "qty": 2,
+      "rate": 176.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "2878-639317157540791550"
+    },
+	{
+      "item_code": "FS006-F1",
+      "qty": 9,
+      "rate": 240.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "9401-639317167386698800"
+    },
+    {
+      "item_code": "FS004-F8",
+      "qty": 4,
+      "rate": 96.0,
+      "rms_other_tax": 0,
+      "rms_tax": 0,
+      "batch_no": "2878-639317162071067022"
+    }
+  ]
+}
